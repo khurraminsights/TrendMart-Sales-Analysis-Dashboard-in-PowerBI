@@ -82,19 +82,6 @@ By using this Power BI dashboard, decision-makers at TrendMart can:
 -    **Filter Dependencies**: Managing cross-filtering among age group, gender, and category without breaking relationships.
 -    **Chart Readability**: Designing visuals that are intuitive and visually consistent for non-technical users.
 
----
-
-## 🎥 Suggested Video Walkthrough (Optional)
-
-To boost engagement, you can create a 2–3 minute video walkthrough highlighting:
-
-1. **Project Overview** (10 sec)
-2. **KPI Summary Cards** (20 sec)
-3. **Category and Customer Insights** (30 sec)
-4. **Time-Based Sales Trends** (30 sec)
-5. **Key Takeaways for Business** (30 sec)
-
-Use **Loom**, **OBS**, or **PowerPoint recording** to produce it. This adds huge value to your portfolio or LinkedIn post.
 
 ---
 
