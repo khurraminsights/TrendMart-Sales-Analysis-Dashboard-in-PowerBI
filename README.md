@@ -2,9 +2,9 @@
 
 ![TrendMart-Sales-Analysis-Dashboard-in-PowerBI](https://github.com/user-attachments/assets/dfbf82c1-71cc-4214-b391-e3d78a27cd32)
 
-# 📊 TrendMart Sales Dashboard – Power BI Analytics Project
+#   TrendMart Sales Dashboard – Power BI Analytics Project
 
-## 🧠 About the Project
+##   About the Project
 
 This project explores **TrendMart's retail sales data** using a fully interactive dashboard built in **Power BI**. The purpose is to uncover key insights related to customer behavior, sales trends, product category performance, and demographic profitability. 
 
@@ -12,7 +12,7 @@ Dashboards like this are crucial in the real world for helping marketing teams, 
 
 ---
 
-## ❓ Problem Statement
+##   Problem Statement
 
 Retail companies often struggle to **understand their customers**, **identify profitable segments**, and **track sales trends** over time. This project addresses the need for a centralized, visual analytics tool that helps answer:
 
@@ -23,22 +23,22 @@ Retail companies often struggle to **understand their customers**, **identify pr
 
 ---
 
-## ✅ Business Questions Answered
+##   Business Questions Answered
 
 This dashboard solves real business use cases, such as:
 
-- 📦 **Which product categories contribute most to total sales?**
-- 👩‍🦱 **Which gender and age group are most profitable?**
-- 🧾 **What is the average transaction value?**
-- 🧑‍💼 **Who are the top 5 customers by spending?**
-- ⏰ **What are the peak sales hours and months?**
-- 👨‍👩‍👧 **What is the distribution of customers by age group?**
-- 📈 **How do daily and monthly sales trends evolve over time?**
-- 💸 **What’s the total spending comparison between genders?**
+-   **Which product categories contribute most to total sales?**
+-   **Which gender and age group are most profitable?**
+-   **What is the average transaction value?**
+-   **Who are the top 5 customers by spending?**
+-   **What are the peak sales hours and months?**
+-   **What is the distribution of customers by age group?**
+-   **How do daily and monthly sales trends evolve over time?**
+-   **What’s the total spending comparison between genders?**
 
 ---
 
-## 💥 Project Impact
+##   Project Impact
 
 By using this Power BI dashboard, decision-makers at TrendMart can:
 
@@ -50,7 +50,7 @@ By using this Power BI dashboard, decision-makers at TrendMart can:
 
 ---
 
-## 🛠️ Tools & Techniques Used
+##  Tools & Techniques Used
 
 - **Power BI Desktop** – For data modeling, visualization, and report creation.
 - **DAX (Data Analysis Expressions)** – For calculated measures and KPIs.
@@ -77,10 +77,10 @@ By using this Power BI dashboard, decision-makers at TrendMart can:
 
 ## 🚧 Challenges Faced
 
-- ⚙️ **DAX Complexity**: Writing custom measures that respond correctly to filters and slicers (e.g., calculating average transaction values, top N customers).
-- 📅 **Time Intelligence**: Handling dates to extract hour, month, and day components without a pre-built calendar table.
-- 🔁 **Filter Dependencies**: Managing cross-filtering among age group, gender, and category without breaking relationships.
-- 📉 **Chart Readability**: Designing visuals that are intuitive and visually consistent for non-technical users.
+-    **DAX Complexity**: Writing custom measures that respond correctly to filters and slicers (e.g., calculating average transaction values, top N customers).
+-    **Time Intelligence**: Handling dates to extract hour, month, and day components without a pre-built calendar table.
+-    **Filter Dependencies**: Managing cross-filtering among age group, gender, and category without breaking relationships.
+-    **Chart Readability**: Designing visuals that are intuitive and visually consistent for non-technical users.
 
 ---
 
@@ -97,9 +97,6 @@ To boost engagement, you can create a 2–3 minute video walkthrough highlightin
 Use **Loom**, **OBS**, or **PowerPoint recording** to produce it. This adds huge value to your portfolio or LinkedIn post.
 
 ---
-
-## 📁 Folder Structure (Recommended for GitHub)
-
 
 ## 👨‍💼 About Me
 
