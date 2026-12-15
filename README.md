@@ -1,8 +1,19 @@
-# TrendMart-Sales-Analysis-Dashboard-in-PowerBI
+# TrendMart · Power BI sales dashboard
+
+The dashboard presents retail sales by segment. Trace its totals back to the [SQL analysis](https://github.com/khurraminsights/TrendMart_SQL_Analytics_Project.pd) and check the selected period before comparing categories.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Trend Mart Sales Analysis Dashboard.pbix](./Trend%20Mart%20Sales%20Analysis%20Dashboard.pbix)
+- [# TrendMart-Sales-Analysis-Dashboard-in-PowerBI.png](./%23%20TrendMart-Sales-Analysis-Dashboard-in-PowerBI.png)
+- [SQL - Retail Sales Analysis_utf .csv](./SQL%20-%20Retail%20Sales%20Analysis_utf%20.csv)
+
+Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
 
 ![TrendMart-Sales-Analysis-Dashboard-in-PowerBI](https://github.com/user-attachments/assets/dfbf82c1-71cc-4214-b391-e3d78a27cd32)
 
-#   TrendMart Sales Dashboard – Power BI Analytics Project
 
 ##   About the Project
 
@@ -91,4 +102,4 @@ I'm a **Data Analyst** with hands-on experience in Power BI, SQL, and Excel. I e
 
 LinkedIn : https://www.linkedin.com/in/khurram-naveed-0083851aa/ 
 
-Email: khurramnaveed4545@gmail.com
+Email: khurramnaveeddddd@gmail.com
