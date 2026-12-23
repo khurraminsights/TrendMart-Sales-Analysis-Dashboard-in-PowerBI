@@ -1,105 +1,60 @@
-# TrendMart · Power BI sales dashboard
+# TrendMart | Retail sales performance dashboard (Power BI)
 
-The dashboard presents retail sales by segment. Trace its totals back to the [SQL analysis](https://github.com/khurraminsights/TrendMart_SQL_Analytics_Project.pd) and check the selected period before comparing categories.
+A Power BI case study exploring transaction values, customer segments, category performance and time patterns. Accompanied by a source CSV and a related SQL analysis.
 
-[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
 
-## Project files
+## Report objectives
 
-- [Trend Mart Sales Analysis Dashboard.pbix](./Trend%20Mart%20Sales%20Analysis%20Dashboard.pbix)
+- Compare recorded sales across categories and periods.
+- Explore average transaction value and high-spending customer IDs.
+- Examine hourly, daily and monthly sales patterns to frame staffing and promotion questions.
+- Compare demographic segments with clearly defined denominators.
+
+## Source data and controls
+
+The supplied retail CSV contains 2,000 rows and 2,000 distinct transaction IDs spanning 2022–2023. It includes 155 distinct customer IDs, 10 blank age values and three blank values each in quantity, price per unit, COGS and total sale. These are independent case-study records, not verified official company data.
+
+| Source control | Value |
+|---|---:|
+| Recorded sales (1,997 nonblank amounts) | 911,720 |
+| Average recorded sales per nonblank transaction | 456.54 |
+| Electronics | 313,810 |
+| Clothing | 311,070 |
+| Beauty | 286,840 |
+| 2022 recorded sales | 452,825 |
+| 2023 recorded sales | 458,895 |
+
+Currency is not documented in the CSV. Sales are not profit. The three category totals reconcile to overall sales.
+
+The [companion SQL project](https://github.com/khurraminsights/TrendMart_SQL_Analytics_Project.pd) uses the exact same supplied CSV. These controls were calculated from the source file, not extracted from a live Power BI model.
+
+## How to review the report
+
+1. Open the PBIX in Power BI Desktop and inspect the saved report before refreshing.
+2. Open the included source CSV. If refresh requires the author's local file path, point the data source at the downloaded file.
+3. Clear filters and compare dataset row count, recorded sales and nonblank transaction average with the controls above.
+4. Validate DAX measures and filter behavior, especially customer counts, missing ages and date grouping.
+
+## Interpretation and next steps
+
+A count of transaction rows is not a distinct customer count; customer attributes can vary across transactions. Treat sales comparisons separately from profit comparisons. Review missing data, period filters and COGS grain before calculating margins. Peaks may inform a staffing or promotion test, but no business impact is established by this sample. The underlying PBIX calculations were not independently executed.
+
+**Skills evidenced:** Power BI report delivery, source-data reconciliation, business KPI definition and retail reporting.
+
+## Repository files
+
 - [# TrendMart-Sales-Analysis-Dashboard-in-PowerBI.png](./%23%20TrendMart-Sales-Analysis-Dashboard-in-PowerBI.png)
 - [SQL - Retail Sales Analysis_utf .csv](./SQL%20-%20Retail%20Sales%20Analysis_utf%20.csv)
+- [Trend Mart Sales Analysis Dashboard.pbix](./Trend%20Mart%20Sales%20Analysis%20Dashboard.pbix)
 
-Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
+<details>
+<summary>Original dashboard preview</summary>
 
 ![TrendMart-Sales-Analysis-Dashboard-in-PowerBI](https://github.com/user-attachments/assets/dfbf82c1-71cc-4214-b391-e3d78a27cd32)
 
-
-##   About the Project
-
-This project explores **TrendMart's retail sales data** using a fully interactive dashboard built in **Power BI**. The purpose is to uncover key insights related to customer behavior, sales trends, product category performance, and demographic profitability. 
-
-Dashboards like this are crucial in the real world for helping marketing teams, sales managers, and business stakeholders make **data-informed decisions** to improve revenue, retention, and operational efficiency.
+</details>
 
 ---
 
-##   Problem Statement
-
-Retail companies often struggle to **understand their customers**, **identify profitable segments**, and **track sales trends** over time. This project addresses the need for a centralized, visual analytics tool that helps answer:
-
-- What products are driving the most revenue?
-- Who are our best customers?
-- When do we sell the most?
-- Which age and gender groups are more profitable?
-
----
-
-##   Business Questions Answered
-
-This dashboard solves real business use cases, such as:
-
--   **Which product categories contribute most to total sales?**
--   **Which gender and age group are most profitable?**
--   **What is the average transaction value?**
--   **Who are the top 5 customers by spending?**
--   **What are the peak sales hours and months?**
--   **What is the distribution of customers by age group?**
--   **How do daily and monthly sales trends evolve over time?**
--   **What’s the total spending comparison between genders?**
-
----
-
-##   Project Impact
-
-By using this Power BI dashboard, decision-makers at TrendMart can:
-
-- Create **targeted marketing campaigns** based on gender and age insights.
-- Adjust **store hours or staffing** based on hourly sales trends.
-- Identify **high-value customers** for loyalty programs.
-- Optimize **product inventory** and category focus based on performance.
-- Monitor **seasonality trends** to plan promotions and advertising.
-
----
-
-##  Tools & Techniques Used
-
-- **Power BI Desktop** – For data modeling, visualization, and report creation.
-- **DAX (Data Analysis Expressions)** – For calculated measures and KPIs.
-- **Excel/CSV (assumed source)** – Flat file data imported for transformation.
-- **Descriptive Analytics** – Trend analysis, segment performance, KPI tracking.
-
----
-
-## 📊 Key Metrics & Visuals on the Dashboard
-
-| Insight | Description |
-|--------|-------------|
-| **Total Sales** | ₹912K — Total revenue generated |
-| **Average Transaction Value** | ₹456.54 — Avg. value per transaction |
-| **Total Sales by Category** | Electronics leads, followed by Clothing and Beauty |
-| **Customer Distribution** | Adults (53%) are the largest customer group |
-| **Top 5 Customers** | Identified based on total spending |
-| **Sales Trend by Hour** | Peak sales around mid-day and evening |
-| **Monthly Revenue** | Steady growth with peaks in Feb, Mar, and Dec |
-| **Gender Spending Comparison** | Females and males show near-equal spending patterns |
-| **Profitable Age Group by Gender** | Females slightly outperform males in spending |
-
----
-
-## 🚧 Challenges Faced
-
--    **DAX Complexity**: Writing custom measures that respond correctly to filters and slicers (e.g., calculating average transaction values, top N customers).
--    **Time Intelligence**: Handling dates to extract hour, month, and day components without a pre-built calendar table.
--    **Filter Dependencies**: Managing cross-filtering among age group, gender, and category without breaking relationships.
--    **Chart Readability**: Designing visuals that are intuitive and visually consistent for non-technical users.
-
-
----
-
-## 👨‍💼 About Me
-
-I'm a **Data Analyst** with hands-on experience in Power BI, SQL, and Excel. I enjoy turning raw data into meaningful business decisions and performance dashboards. This project is part of my growing portfolio in business intelligence and analytics.
-
-LinkedIn : https://www.linkedin.com/in/khurram-naveed-0083851aa/ 
-
-Email: khurramnaveeddddd@gmail.com
+**Khurram Naveed** | Independent analytics portfolio
